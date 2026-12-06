@@ -1,0 +1,17 @@
+plugins {
+    id 'maven-publish'
+}
+
+group = 'com.github.inmsuvo'
+version = '1.0.0'
+
+publishing {
+    publications {
+        maven(MavenPublication) {
+            groupId = 'com.github.inmsuvo'
+            artifactId = 'PullToRefresh'
+            version = '1.0.0'
+            artifact file('libs/PullToRefresh.aar')
+        }
+    }
+}
